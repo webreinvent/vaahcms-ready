@@ -18,9 +18,8 @@
         "laravel/framework": "^13.0",
         "laravel/sanctum": "^4.3",
         "laravel/tinker": "^3.0",
-        "maatwebsite/excel": "^3.1.64",
         "webreinvent/laravel-nestable": "^0.0.3",
-        "webreinvent/vaahcms": "2.3.4",
+        "webreinvent/vaahcms": "dev-3.x-feature/upgrade-vaahcms",
         "webreinvent/vaahextend": "2.*",
         "zanysoft/laravel-zip": "^3.0"
     },
