@@ -25,3 +25,4 @@ yarn-error.log
 /storage/framework/cache/*
 !/storage/framework/cache/.gitkeep
 /storage/debugbar/*
+.env.before_lerd
